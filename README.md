@@ -1,7 +1,7 @@
 # Penny — Offline Group Expense Manager
 
 Open-source · Free · Privacy-first
-
+Maintained by Jayden Constantine
 ---
 
 ## Overview
